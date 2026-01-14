@@ -1,0 +1,4 @@
+doc/ideas.md
+data/*
+reports/*
+*.pyc
